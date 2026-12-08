@@ -10,6 +10,7 @@ func createWebView(container: UIView, WKSMH: WKScriptMessageHandler, WKND: WKNav
     let userContentController = WKUserContentController()
 
     userContentController.add(WKSMH, name: "print")
+    userContentController.add(WKSMH, name: "ecpush")
 
     config.userContentController = userContentController
 

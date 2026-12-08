@@ -16,5 +16,7 @@
 	<true/>
 	<key>com.apple.security.print</key>
 	<true/>
+	<key>aps-environment</key>
+	<string>production</string>
 </dict>
 </plist>
